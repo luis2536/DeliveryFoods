@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="es" class="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Cintrope AI-Enterprise SaaS Core</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            cyberNight: '#060913',
+            cyberSurface: '#0B1120',
+            cyberCard: '#0F172A',
+            cyberBorder: '#1E293B',
+            neonGreen: '#00FF9D',
+            cyberCyan: '#00F0FF',
+            cyberPurple: '#A855F7',
+            cyberCrimson: '#FF3B5C',
+          }
+        }
+      }
+    }
+  </script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    body { background-color: #060913; font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+  </style>
+</head>
+<body class="text-slate-100 min-h-screen flex flex-col justify-between selection:bg-neonGreen selection:text-black">
+
+  <!-- Top Cyber Status Bar -->
+  <header class="bg-cyberSurface border-b border-cyberBorder px-4 py-3 flex items-center justify-between sticky top-0 z-50">
+    <div class="flex items-center space-x-3">
+      <div class="w-9 h-9 rounded-lg bg-cyberNight border border-neonGreen flex items-center justify-center text-neonGreen font-black text-lg shadow-[0_0_10px_rgba(0,255,157,0.3)]">
+        C
+      </div>
+      <div>
+        <div class="flex items-center space-x-1">
+          <span class="font-black text-sm mono tracking-wider">CINTROPE</span>
+          <span class="font-black text-sm mono text-neonGreen">AI CORE</span>
+        </div>
+        <span class="text-xs text-slate-400 mono block" id="shiftBadge">#SHIFT-202611-X01 (Activo)</span>
+      </div>
+    </div>
+    <div class="flex items-center space-x-2">
+      <span class="px-2.5 py-1 rounded-full text-xs mono font-bold bg-cyberNight border border-cyberCyan text-cyberCyan">
+        🍔 FASTFOOD
+      </span>
+      <span class="px-2.5 py-1 rounded-full text-xs mono font-bold bg-cyberNight border border-neonGreen text-neonGreen">
+        ADMIN
+      </span>
+    </div>
+  </header>
+
+  <!-- Main View Container -->
+  <main class="flex-1 p-4 max-w-5xl mx-auto w-full space-y-5">
+
+    <!-- Active Shift Status & Key Metrics -->
+    <section class="grid grid-cols-2 md:grid-cols-4 gap-3">
+      <div class="bg-cyberCard border border-cyberBorder p-3 rounded-xl">
+        <span class="text-xs text-slate-400 mono uppercase block">Ventas Turno</span>
+        <span class="text-xl font-black text-neonGreen mono">$482.50</span>
+      </div>
+      <div class="bg-cyberCard border border-cyberBorder p-3 rounded-xl">
+        <span class="text-xs text-slate-400 mono uppercase block">Fondo Inicial</span>
+        <span class="text-xl font-black text-cyberCyan mono">$150.00</span>
+      </div>
+      <div class="bg-cyberCard border border-cyberBorder p-3 rounded-xl">
+        <span class="text-xs text-slate-400 mono uppercase block">Órdenes Activas</span>
+        <span class="text-xl font-black text-slate-100 mono">14</span>
+      </div>
+      <div class="bg-cyberCard border border-cyberBorder p-3 rounded-xl">
+        <span class="text-xs text-slate-400 mono uppercase block">Cifrado Datos</span>
+        <span class="text-sm font-bold text-neonGreen mono">AES-256 OK</span>
+      </div>
+    </section>
+
+    <!-- Modules Navigation Tabs -->
+    <div class="flex space-x-2 overflow-x-auto pb-1 border-b border-cyberBorder text-xs mono">
+      <button class="px-4 py-2 rounded-t-lg bg-cyberCard border-b-2 border-neonGreen text-neonGreen font-bold whitespace-nowrap">
+        <i class="fa-solid fa-cash-register mr-1"></i> 1. POS Táctil
+      </button>
+      <button class="px-4 py-2 rounded-t-lg text-slate-400 hover:text-white whitespace-nowrap">
+        <i class="fa-solid fa-brain mr-1"></i> 2. Agente IA Core
+      </button>
+      <button class="px-4 py-2 rounded-t-lg text-slate-400 hover:text-white whitespace-nowrap">
+        <i class="fa-solid fa-truck-fast mr-1"></i> 3. Logística GPS
+      </button>
+      <button class="px-4 py-2 rounded-t-lg text-slate-400 hover:text-white whitespace-nowrap">
+        <i class="fa-solid fa-file-invoice-dollar mr-1"></i> 4. Arqueo Caja
+      </button>
+      <button class="px-4 py-2 rounded-t-lg text-slate-400 hover:text-white whitespace-nowrap">
+        <i class="fa-solid fa-scale-balanced mr-1"></i> 5. Legal & EULA
+      </button>
+    </div>
+
+    <!-- POS Section & Fast Touch Grid -->
+    <section class="grid grid-cols-1 md:grid-cols-3 gap-4">
+      <div class="md:col-span-2 space-y-3">
+        <div class="flex space-x-2">
+          <input type="text" placeholder="Buscar producto o escanear código de barra..." class="flex-1 bg-cyberCard border border-cyberBorder rounded-lg px-3 py-2 text-sm text-slate-100 focus:outline-none focus:border-neonGreen">
+          <button class="bg-cyberSurface border border-cyberCyan text-cyberCyan px-4 py-2 rounded-lg font-bold text-sm">
+            <i class="fa-solid fa-barcode"></i>
+          </button>
+        </div>
+
+        <div class="grid grid-cols-2 sm:grid-cols-3 gap-3">
+          <div class="bg-cyberCard border border-cyberBorder p-3 rounded-xl hover:border-neonGreen cursor-pointer transition">
+            <span class="text-xs text-slate-500 mono">775001001</span>
+            <h4 class="font-bold text-sm mt-1">Cyber Burger Doble</h4>
+            <span class="text-xs text-slate-400 block">Stock: 45</span>
+            <div class="flex items-center justify-between mt-2">
+              <span class="text-neonGreen font-black mono text-base">$9.50</span>
+              <button class="w-7 h-7 rounded-full bg-neonGreen text-black flex items-center justify-center font-bold text-sm">+</button>
+            </div>
+          </div>
+          <div class="bg-cyberCard border border-cyberBorder p-3 rounded-xl hover:border-neonGreen cursor-pointer transition">
+            <span class="text-xs text-slate-500 mono">775001002</span>
+            <h4 class="font-bold text-sm mt-1">Pizza Neon Pepperoni</h4>
+            <span class="text-xs text-slate-400 block">Stock: 28</span>
+            <div class="flex items-center justify-between mt-2">
+              <span class="text-neonGreen font-black mono text-base">$14.90</span>
+              <button class="w-7 h-7 rounded-full bg-neonGreen text-black flex items-center justify-center font-bold text-sm">+</button>
+            </div>
+          </div>
+          <div class="bg-cyberCard border border-cyberBorder p-3 rounded-xl hover:border-neonGreen cursor-pointer transition">
+            <span class="text-xs text-slate-500 mono">775001004</span>
+            <h4 class="font-bold text-sm mt-1">Bebida Nitro 500ml</h4>
+            <span class="text-xs text-slate-400 block">Stock: 120</span>
+            <div class="flex items-center justify-between mt-2">
+              <span class="text-neonGreen font-black mono text-base">$3.50</span>
+              <button class="w-7 h-7 rounded-full bg-neonGreen text-black flex items-center justify-center font-bold text-sm">+</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Cart Drawer Summary -->
+      <div class="bg-cyberCard border border-cyberBorder p-4 rounded-xl flex flex-col justify-between space-y-4">
+        <div>
+          <div class="flex justify-between items-center border-b border-cyberBorder pb-2">
+            <h3 class="font-bold mono text-sm"><i class="fa-solid fa-cart-shopping text-neonGreen mr-1"></i> Orden Actual</h3>
+            <span class="text-xs text-slate-400">2 ítems</span>
+          </div>
+          <div class="space-y-2 mt-3 text-xs">
+            <div class="flex justify-between">
+              <span>1x Cyber Burger Doble</span>
+              <span class="mono font-bold">$9.50</span>
+            </div>
+            <div class="flex justify-between">
+              <span>1x Bebida Nitro 500ml</span>
+              <span class="mono font-bold">$3.50</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="border-t border-cyberBorder pt-3 space-y-2 text-xs">
+          <div class="flex justify-between text-slate-400">
+            <span>Subtotal:</span>
+            <span class="mono font-bold text-slate-100">$13.00</span>
+          </div>
+          <div class="flex justify-between text-slate-400">
+            <span>IVA (16%):</span>
+            <span class="mono font-bold text-slate-100">$2.08</span>
+          </div>
+          <div class="flex justify-between text-sm font-bold pt-1 border-t border-cyberBorder">
+            <span class="text-slate-100">TOTAL:</span>
+            <span class="mono text-neonGreen font-black text-lg">$15.08</span>
+          </div>
+          <button class="w-full bg-neonGreen hover:bg-emerald-400 text-black font-black py-2.5 rounded-lg mono text-xs uppercase tracking-wider shadow-[0_0_15px_rgba(0,255,157,0.4)] transition">
+            <i class="fa-solid fa-bolt mr-1"></i> Cobrar y Facturar
+          </button>
+          <button class="w-full bg-cyberSurface hover:bg-slate-800 text-cyberCyan border border-cyberCyan font-bold py-2 rounded-lg mono text-xs uppercase tracking-wider transition">
+            <i class="fa-brands fa-whatsapp mr-1"></i> Enviar Factura WhatsApp
+          </button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Bottom Bar for PWA Mobile Nav -->
+  <footer class="bg-cyberSurface border-t border-cyberBorder px-4 py-2 flex justify-around text-center text-slate-400 text-xs mono">
+    <div class="text-neonGreen cursor-pointer"><i class="fa-solid fa-cash-register block text-base mb-1"></i>POS</div>
+    <div class="cursor-pointer"><i class="fa-solid fa-brain block text-base mb-1"></i>IA Core</div>
+    <div class="cursor-pointer"><i class="fa-solid fa-truck block text-base mb-1"></i>GPS</div>
+    <div class="cursor-pointer"><i class="fa-solid fa-bell block text-base mb-1"></i>Alertas</div>
+    <div class="cursor-pointer"><i class="fa-solid fa-bars block text-base mb-1"></i>Más</div>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,6 @@
+{
+  "name": "Cintrope AI",
+  "description": "Plataforma SaaS Multi-Universal Cyber-Dark con IA Core, POS Táctil, Logística y Compliance",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
